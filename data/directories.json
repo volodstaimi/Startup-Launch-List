@@ -15757,5 +15757,14 @@
     "pricing": "Freemium",
     "category": "🚀 Startup Directory",
     "description": "Curated directory where founders list new startups, SaaS tools and indie products. Free listings wait at least 7 days and need a badge on the submitted site; paid plans start at $19 one-time."
+  },
+  {
+    "name": "Europe Instead",
+    "url": "https://europeinstead.com",
+    "domain_rating": null,
+    "link_type": null,
+    "pricing": "Free",
+    "category": "💻 Software Directory",
+    "description": "Directory of European-made software; free listing for European vendors, with a sourced origin score and data-exposure level per tool."
   }
 ]
