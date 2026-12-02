@@ -15669,6 +15669,15 @@
     "description": "Software discovery and comparison directory with free reviewed listings and optional paid promotion."
   },
   {
+    "name": "BotsTest",
+    "url": "https://botstest.com",
+    "domain_rating": null,
+    "link_type": null,
+    "pricing": "Freemium",
+    "category": "🤖 AI Directory",
+    "description": "Robotics and embodied AI directory that accepts hardware, software, models, and research resources. Free Community listings require editorial approval. Optional paid plans are listed at https://botstest.com/submit/."
+  },
+  {
     "name": "FalcoScan",
     "url": "https://falcoscan.com",
     "domain_rating": null,
