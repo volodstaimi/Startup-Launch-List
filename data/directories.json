@@ -15757,5 +15757,14 @@
     "pricing": "Freemium",
     "category": "🚀 Startup Directory",
     "description": "Curated directory where founders list new startups, SaaS tools and indie products. Free listings wait at least 7 days and need a badge on the submitted site; paid plans start at $19 one-time."
+  },
+  {
+    "name": "CodeTrendy",
+    "url": "https://codetrendy.com",
+    "domain_rating": null,
+    "link_type": null,
+    "pricing": "Freemium",
+    "category": "🚀 Startup Directory",
+    "description": "Directory where builders list and discover new startups, dev tools and online products. Free listings need a free account and a badge on the submitted site and wait 30+ days; paid plans start at $21 one-time."
   }
 ]
