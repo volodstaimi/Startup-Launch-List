@@ -2169,6 +2169,15 @@
     "description": "Web directory of verified website listings with reviews, ratings and contact details, organized by category."
   },
   {
+    "name": "Tool Index",
+    "url": "https://toolindex.net",
+    "domain_rating": 71,
+    "link_type": "Dofollow",
+    "pricing": "Freemium",
+    "category": "💻 Software Directory",
+    "description": "Curated directory of AI tools, SaaS and developer software; free listing with a link back or paid from $29.99."
+  },
+  {
     "name": "SiteLike",
     "url": "https://www.sitelike.org",
     "domain_rating": 70,
