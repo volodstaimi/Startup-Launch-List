@@ -15757,5 +15757,14 @@
     "pricing": "Freemium",
     "category": "🚀 Startup Directory",
     "description": "Curated directory where founders list new startups, SaaS tools and indie products. Free listings wait at least 7 days and need a badge on the submitted site; paid plans start at $19 one-time."
+  },
+  {
+  "name": "Goldmarked",
+  "url": "https://goldmarked.com",
+  "domain_rating": null,
+  "link_type": "Nofollow",
+  "pricing": "Freemium",
+  "category": "💻 Software Directory",
+  "description": "A software directory with alternatives and comparison pages. Free listing; the link becomes dofollow once the site's badge is on your website."
   }
 ]
