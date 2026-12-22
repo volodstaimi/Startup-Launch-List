@@ -15757,5 +15757,14 @@
     "pricing": "Freemium",
     "category": "🚀 Startup Directory",
     "description": "Curated directory where founders list new startups, SaaS tools and indie products. Free listings wait at least 7 days and need a badge on the submitted site; paid plans start at $19 one-time."
+  },
+  {
+    "name": "FinderLaunch",
+    "url": "https://finderlaunch.com",
+    "domain_rating": null,
+    "link_type": "Dofollow",
+    "pricing": "Freemium",
+    "category": "🚀 Startup Directory",
+    "description": "Launch platform and directory for new products, with upvotes and comments. Free launches go live 65 or more days after you submit and need no badge; $4.99 once picks an earlier day."
   }
 ]
