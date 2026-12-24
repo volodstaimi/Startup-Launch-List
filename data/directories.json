@@ -5733,6 +5733,15 @@
     "description": "Paid-only AI tools directory: US$19.99 one-time plus applicable tax (refunded if declined). Paid listings have dofollow links; other links may be nofollow."
   },
   {
+    "name": "Stepthrough AI Tools Directory",
+    "url": "https://ynteractive.com/content/ai-tools",
+    "domain_rating": 44,
+    "link_type": "Dofollow",
+    "pricing": "Free",
+    "category": "🤖 AI Directory",
+    "description": "Free, hand-reviewed AI tool directory with a no-key submission API and MCP server for agents; each listing can get a free how-to lesson."
+  },
+  {
     "name": "AI Agents Directory",
     "url": "https://aiagentsdirectory.com",
     "domain_rating": 43,
