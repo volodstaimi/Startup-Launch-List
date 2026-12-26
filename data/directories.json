@@ -15757,5 +15757,14 @@
     "pricing": "Freemium",
     "category": "🚀 Startup Directory",
     "description": "Curated directory where founders list new startups, SaaS tools and indie products. Free listings wait at least 7 days and need a badge on the submitted site; paid plans start at $19 one-time."
+  },
+  {
+    "name": "MCPMails Open Directory",
+    "url": "https://mcpmails.com/directory",
+    "domain_rating": null,
+    "link_type": "Dofollow",
+    "pricing": "Free",
+    "category": "🤖 AI Directory",
+    "description": "Free open directory of 470+ MCP servers, Agent Skills (SKILL.md), plugins, and HTTP x402 APIs with JSON/RSS/llms.txt feeds, zero-auth MCP server, and clean dofollow listings on free owner verification."
   }
 ]
