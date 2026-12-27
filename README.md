@@ -394,7 +394,7 @@ Top DR: **96** · Dofollow: **335**
 | [IndieHackerStacks](https://indiehackerstacks.com) | 35 | ❌ Nofollow | Free | Discover the best tools from fellow indie hackers to build your product. |
 | [ShipYard HQ](https://shipyardhq.dev) | 35 | ✅ Dofollow | Free | Shipyard shows what builders are actually clicking on. |
 | [TinyLaunchpad](https://tinylaunchpad.com) | 35 | ✅ Dofollow | Free | Fresh products and startups launched every Monday. |
-| [rankinpublic.xyz](https://rankinpublic.xyz) | 35 | ❌ Nofollow | — | Live product rankings |
+| [RankInPublic](https://rankinpublic.xyz/agents) | 55 | ✅ Dofollow (badge/social) | Free | SaaS directory & weekly tournaments with keyless Agent API (`/api/agent/submit`, `/llms.txt`) |
 | [toolfolio](https://toolfolio.io) | 35 | ❌ Nofollow | Free | All the tools & resources you need, in one place. |
 | [Alternatives.co](https://alternatives.co) | 35 | ✅ Dofollow | — | Software alternatives directory helping users find and compare alternative products to popular software tools. |
 | [Coindoo](https://coindoo.com/submit-press-releast) | 35 | ❌ Nofollow | — | Cryptocurrency news and review platform accepting press releases and startup submissions in the crypto space. |
