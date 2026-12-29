@@ -15651,6 +15651,15 @@
     "description": "Listing site for AI tools and apps, where creators can add their own products."
   },
   {
+    "name": "Agent Index",
+    "url": "https://aiagentindex.com",
+    "domain_rating": null,
+    "link_type": null,
+    "pricing": "Freemium",
+    "category": "🤖 AI Directory",
+    "description": "Directory of AI agents, agent tools, MCP servers and AI agencies. Free to submit without an account; a Featured place is a paid option."
+  },
+  {
     "name": "Altimateguide",
     "url": "https://altimateguide.com",
     "domain_rating": null,
@@ -15676,6 +15685,15 @@
     "pricing": "Freemium",
     "category": "🤖 AI Directory",
     "description": "AI market tracker and directory covering 8,000+ AI products across 30 markets; free listing, paid plans for market data."
+  },
+  {
+    "name": "itjustclicked",
+    "url": "https://itjustclicked.com",
+    "domain_rating": null,
+    "link_type": null,
+    "pricing": "Freemium",
+    "category": "💻 Software Directory",
+    "description": "Shortlists of software, AI tools and agencies grouped by the buyer they fit. Free to submit without an account; labelled featured places are a paid option."
   },
   {
     "name": "JustLaunched",
@@ -15730,6 +15748,15 @@
     "pricing": "Free",
     "category": "🚀 Startup Directory",
     "description": "Free weekly launch platform for indie makers where every launch gets feedback from 3 makers and traffic stats are public; dofollow with the badge or a top 3 weekly finish, otherwise nofollow."
+  },
+  {
+    "name": "Lister",
+    "url": "https://www.lister.ai",
+    "domain_rating": null,
+    "link_type": null,
+    "pricing": "Freemium",
+    "category": "💻 Software Directory",
+    "description": "Top 10 rankings of AI tools, SaaS and agencies. Free to submit for review, with paid options."
   },
   {
     "name": "QuickMatch",
