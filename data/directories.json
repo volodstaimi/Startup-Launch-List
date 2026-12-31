@@ -13878,6 +13878,15 @@
     "description": "Index of affiliate programs run by independent software companies, comparing commission rates and terms."
   },
   {
+    "name": "Remote Builders",
+    "url": "https://remotebuilders.io/directory/join",
+    "domain_rating": 10,
+    "link_type": "Dofollow",
+    "pricing": "Free",
+    "category": "🚀 Startup Directory",
+    "description": "Curated founder and remote-first B2B product directory with free verified listings, JSON/Markdown profile twins, and an open MCP/REST submission API."
+  },
+  {
     "name": "Silicon Prairie Tech",
     "url": "http://siliconprairietech.com/invite",
     "domain_rating": 10,
