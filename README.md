@@ -1729,6 +1729,7 @@ Top DR: **93** · Dofollow: **25**
 | [AlternativeTo](https://alternativeto.net) | **79** | ✅ Dofollow | Free | Crowdsourced software recommendations and alternatives. |
 | [Software Advice](https://www.softwareadvice.com/vendors) | **79** | ❌ Nofollow | Freemium | Gartner company providing free software recommendations and reviews to help businesses find the right technology. |
 | [SaaSHub](https://www.saashub.com) | **76** | ❌ Nofollow | Free | Software alternatives and reviews platform. |
+| [AffiliList](https://www.affililist.com/submit) | 30+ | Dofollow | Paid ($39 one-time) | Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs |
 | [Get App](https://www.gartner.com/en/digital-marke) | **76** | ❌ Nofollow | Free | Gartner-owned software discovery platform helping businesses compare and choose the right business applications. |
 | [GetApp](https://getapp.com) | **76** | ❌ Nofollow | Freemium | Software recommendation engine powered by Gartner, helping SMBs find and compare business software solutions. |
 | [Trust Radius](http://trustradius.com) | **76** | ❌ Nofollow | Freemium | Enterprise software review platform providing in-depth, verified reviews from real technology users. |
